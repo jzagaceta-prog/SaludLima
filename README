@@ -3,5 +3,5 @@ git init salud-lima-bigdata && cd salud-lima-bigdata
 mkdir -p data notebooks src dashboards docs
 echo "# SaludLima Predictiva" > README.md
 git add . && git commit -m "Estructura inicial del proyecto integrador"
-git remote add origin https://github.com/<usuario>/salud-lima-bigdata.git
+git remote add origin https://github.com/jzagaceta-prog/salud-lima-bigdata.git
 git push -u origin main
